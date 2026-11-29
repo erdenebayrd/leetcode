@@ -1,47 +1,56 @@
-class UnionFind:
-    def __init__(self, n: int):
-        self.parent = [node for node in range(n)]
-        self.rank = [0] * n
+class DSU:
+    def __init__(self):
+        self.parents = {}
+        self.rank = {}
     
-    def findParent(self, node: int) -> int:
-        if node == self.parent[node]:
+    def find_parent(self, node):
+        if node not in self.parents:
+            self.parents[node] = node
+        
+        if node == self.parents[node]:
             return node
-        self.parent[node] = self.findParent(self.parent[node])
-        return self.parent[node]
+        
+        self.parents[node] = self.find_parent(self.parents[node])
+        return self.parents[node]
     
-    def connect(self, nodeU: int, nodeV: int) -> None:
-        parentU = self.findParent(nodeU)
-        parentV = self.findParent(nodeV)
-        if self.rank[parentU] > self.rank[parentV]:
-            self.parent[parentV] = parentU
-        elif self.rank[parentU] < self.rank[parentV]:
-            self.parent[parentU] = parentV
-        else: # self.rank[parentU] == self.rank[parentV]:
-            self.parent[parentU] = parentV
-            self.rank[parentV] += 1
-    
+    def connect(self, node_u, node_v):
+        parent_u = self.find_parent(node_u)
+        parent_v = self.find_parent(node_v)
+        if parent_u == parent_v:
+            return
+        
+        if parent_u not in self.rank:
+            self.rank[parent_u] = 0
+        
+        if parent_v not in self.rank:
+            self.rank[parent_v] = 0
+        
+        if self.rank[parent_u] < self.rank[parent_v]:
+            self.parents[parent_u] = parent_v
+        elif self.rank[parent_u] > self.rank[parent_v]:
+            self.parents[parent_v] = parent_u
+        else:
+            self.rank[parent_v] += 1
+            self.parents[parent_u] = parent_v
+
 class Solution:
     def friendRequests(self, n: int, restrictions: List[List[int]], requests: List[List[int]]) -> List[bool]:
-        # time: O(N + O(len(requests) * len(restrictions))) => O(N ^ 2)
-        pool = UnionFind(n) # O(N)
+        # time: O(len(requests) * len(restrictions))
+        # space: O(n)
+        # method: DSU
+        dsu = DSU()
         result = []
-        for u, v in requests: # O(len(requests))
-            parentU = pool.findParent(u)
-            parentV = pool.findParent(v)
-            if parentU > parentV:
-                parentV, parentU = parentU, parentV
-            restricted = False
-            for x, y in restrictions: # O(len(restrictions))
-                parentX = pool.findParent(x)
-                parentY = pool.findParent(y)
-                if parentX > parentY:
-                    parentY, parentX = parentX, parentY
-                if parentX == parentU and parentY == parentV:
-                    restricted = True
+        for u, v in requests:
+            parent_u = dsu.find_parent(u)
+            parent_v = dsu.find_parent(v)
+            for x, y in restrictions:
+                parent_x = dsu.find_parent(x)
+                parent_y = dsu.find_parent(y)
+                if (parent_u == parent_x and parent_v == parent_y) or (parent_u == parent_y and parent_v == parent_x):
+                    result.append(False)
                     break
-            if restricted:
-                result.append(False)
             else:
                 result.append(True)
-                pool.connect(u, v)
+                dsu.connect(parent_u, parent_v)
+
         return result
