@@ -789,6 +789,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1660-correct-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1660-correct-a-binary-tree) |
 | [1674-minimum-moves-to-make-array-complementary](https://github.com/erdenebayrd/leetcode/tree/master/1674-minimum-moves-to-make-array-complementary) |
 | [1713-dot-product-of-two-sparse-vectors](https://github.com/erdenebayrd/leetcode/tree/master/1713-dot-product-of-two-sparse-vectors) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1790-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/erdenebayrd/leetcode/tree/master/1790-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [1797-design-authentication-manager](https://github.com/erdenebayrd/leetcode/tree/master/1797-design-authentication-manager) |
 | [1813-maximum-erasure-value](https://github.com/erdenebayrd/leetcode/tree/master/1813-maximum-erasure-value) |
@@ -1517,6 +1518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/erdenebayrd/leetcode/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1660-correct-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1660-correct-a-binary-tree) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/erdenebayrd/leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/erdenebayrd/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2092-find-all-people-with-secret](https://github.com/erdenebayrd/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2101-detonate-the-maximum-bombs](https://github.com/erdenebayrd/leetcode/tree/master/2101-detonate-the-maximum-bombs) |
@@ -1587,6 +1589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1559-detect-cycles-in-2d-grid](https://github.com/erdenebayrd/leetcode/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1660-correct-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1660-correct-a-binary-tree) |
 | [1730-shortest-path-to-get-food](https://github.com/erdenebayrd/leetcode/tree/master/1730-shortest-path-to-get-food) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/erdenebayrd/leetcode/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2092-find-all-people-with-secret](https://github.com/erdenebayrd/leetcode/tree/master/2092-find-all-people-with-secret) |
 | [2101-detonate-the-maximum-bombs](https://github.com/erdenebayrd/leetcode/tree/master/2101-detonate-the-maximum-bombs) |
@@ -2008,6 +2011,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1490-clone-n-ary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1490-clone-n-ary-tree) |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/erdenebayrd/leetcode/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1660-correct-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1660-correct-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1790-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/erdenebayrd/leetcode/tree/master/1790-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/erdenebayrd/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/erdenebayrd/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -2062,6 +2066,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1485-clone-binary-tree-with-random-pointer](https://github.com/erdenebayrd/leetcode/tree/master/1485-clone-binary-tree-with-random-pointer) |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/erdenebayrd/leetcode/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1660-correct-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1660-correct-a-binary-tree) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1790-lowest-common-ancestor-of-a-binary-tree-iii](https://github.com/erdenebayrd/leetcode/tree/master/1790-lowest-common-ancestor-of-a-binary-tree-iii) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/erdenebayrd/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/erdenebayrd/leetcode/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -2769,11 +2774,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1257-smallest-common-region](https://github.com/erdenebayrd/leetcode/tree/master/1257-smallest-common-region) |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/erdenebayrd/leetcode/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 ## Lowest Common Ancestor
 |  |
 | ------- |
 | [1257-smallest-common-region](https://github.com/erdenebayrd/leetcode/tree/master/1257-smallest-common-region) |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/erdenebayrd/leetcode/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
+| [1740-find-distance-in-a-binary-tree](https://github.com/erdenebayrd/leetcode/tree/master/1740-find-distance-in-a-binary-tree) |
 ## Graph Coloring
 |  |
 | ------- |
