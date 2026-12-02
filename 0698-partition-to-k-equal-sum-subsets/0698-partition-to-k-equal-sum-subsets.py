@@ -5,26 +5,19 @@ class Solution:
         
         n = len(nums)
         total = sum(nums)
-        m = total // k
+        target_sum = total // k
 
-        if m * k != total or max(nums) > m:
+        if target_sum * k != total or max(nums) > target_sum:
             return False
 
-        @cache
-        def solve(bitmask: int, current_sum: int) -> bool:
-            if current_sum == 0 and bitmask == (1 << n) - 1:
-                return True
-            
-            if current_sum == 0:
-                return solve(bitmask, m)
-            
-            result = False
-            for i in range(n):
-                if (bitmask >> i) & 1:
-                    continue
-                
-                result |= solve(bitmask | (1 << i), current_sum - nums[i])
-
-            return result
+        submask_sum = [-1] * (1 << n)
+        submask_sum[0] = 0
         
-        return solve(0, m)
+        for bitmask in range(1 << n):
+            for i in range(n):
+                if (bitmask >> i) & 1 or submask_sum[bitmask] == -1 or submask_sum[bitmask] + nums[i] > target_sum:
+                    continue
+
+                submask_sum[bitmask | (1 << i)] = (submask_sum[bitmask] + nums[i]) % target_sum
+        
+        return submask_sum[(1 << n) - 1] == 0
