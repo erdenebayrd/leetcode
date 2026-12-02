@@ -14,8 +14,11 @@ class Solution:
         submask_sum[0] = 0
         
         for bitmask in range(1 << n):
+            if submask_sum[bitmask] == -1:
+                continue
+
             for i in range(n):
-                if (bitmask >> i) & 1 or submask_sum[bitmask] == -1 or submask_sum[bitmask] + nums[i] > target_sum:
+                if (bitmask >> i) & 1 or submask_sum[bitmask] + nums[i] > target_sum:
                     continue
 
                 submask_sum[bitmask | (1 << i)] = (submask_sum[bitmask] + nums[i]) % target_sum
