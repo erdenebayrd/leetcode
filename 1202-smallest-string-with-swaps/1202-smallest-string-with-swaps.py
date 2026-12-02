@@ -6,44 +6,33 @@ class Solution:
         # space: O(V)
         # method: BFS + count sort
         n = len(s)
-        adj = {}
+        adj = defaultdict(list)
         for u, v in pairs:
-            if u not in adj:
-                adj[u] = []
-            if v not in adj:
-                adj[v] = []
-            
             adj[u].append(v)
             adj[v].append(u)
         
         components = [-1] * n
-        seen = set()
 
         def bfs(node: int, value: int) -> None:
             queue = deque()
             queue.append(node)
-            seen.add(node)
 
             while queue:
                 node = queue.popleft()
                 components[node] = value
-                if node not in adj:
-                    continue
                 for neighbor in adj[node]:
-                    if neighbor in seen:
+                    if components[neighbor] != -1:
                         continue
-                    seen.add(neighbor)
+                    components[neighbor] = value
                     queue.append(neighbor)
         
-        chars = {}
+        chars = defaultdict(list)
         value = -1
         for i in range(n):
             ch = s[i]
-            if ch not in chars:
-                chars[ch] = []
             chars[ch].append(i)
 
-            if i not in seen:
+            if components[i] == -1:
                 value += 1
                 bfs(i, value)
         
@@ -54,8 +43,6 @@ class Solution:
         result = [''] * n
         for ascii_value in range(ord('a'), ord('z') + 1):
             ch = chr(ascii_value)
-            if ch not in chars:
-                continue
             for index in chars[ch]:
                 result[groups[components[index]].pop()] = ch
         
