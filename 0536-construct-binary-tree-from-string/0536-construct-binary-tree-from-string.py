@@ -17,7 +17,8 @@ class Solution:
         def iterate(s: str):
             if '(' not in s:
                 yield int(s)
-
+                return
+            
             is_positive = 1
             current_number = inf
             for ch in s:
