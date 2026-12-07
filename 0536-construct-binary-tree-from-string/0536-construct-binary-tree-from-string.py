@@ -12,43 +12,37 @@ class Solution:
         if not s:
             return None
 
-        inf = float('inf')
+        if "(" not in s:
+            return TreeNode(int(s))
 
-        def iterate(s: str):
-            if '(' not in s:
-                yield int(s)
-                return
-            
-            is_positive = 1
-            current_number = inf
-            for ch in s:
-                if ch == '(' or ch == ')':
-                    if current_number != inf:
-                        yield current_number * is_positive
-                    yield ch
-                    current_number = inf
-                    is_positive = 1
-                elif ch == '-':
-                    is_positive = -1
-                else:
-                    if current_number == inf:
-                        current_number = int(ch)
+        current_number = None
+        sign = 1
+        stack = [TreeNode()]
+
+        for token in s:
+            if token == '-':
+                sign = -1
+            elif token == '(' or token == ')':
+                if current_number:
+                    stack[-1].val = sign * current_number
+                    current_number = None
+                    sign = 1
+                
+                if token == '(':
+                    node = TreeNode()
+                    if not stack[-1].left:
+                        stack[-1].left = node
                     else:
-                        current_number = current_number * 10 + int(ch)
-        
-        node = TreeNode()
-        stack = [node]
-        for ch in iterate(s):
-            if ch == '(':
-                node = TreeNode()
-                if stack[-1].left is None:
-                    stack[-1].left = node
+                        stack[-1].right = node
+                    
+                    stack.append(node)
                 else:
-                    stack[-1].right = node
-                stack.append(node)
-            elif ch == ')':
-                stack.pop()
+                    stack.pop()
             else: # number
-                stack[-1].val = ch
-        
+                if not current_number:
+                    current_number = 0
+                current_number = current_number * 10 + int(token)
+            
+        assert len(stack) == 1
+
         return stack[-1]
