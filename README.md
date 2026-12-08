@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/erdenebayrd/leetcode/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1874-minimize-product-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1874-minimize-product-sum-of-two-arrays) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/erdenebayrd/leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1882-process-tasks-using-servers](https://github.com/erdenebayrd/leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1895-largest-magic-square](https://github.com/erdenebayrd/leetcode/tree/master/1895-largest-magic-square) |
 | [1914-cyclically-rotating-a-grid](https://github.com/erdenebayrd/leetcode/tree/master/1914-cyclically-rotating-a-grid) |
@@ -521,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1067-campus-bikes-ii](https://github.com/erdenebayrd/leetcode/tree/master/1067-campus-bikes-ii) |
 | [1386-cinema-seat-allocation](https://github.com/erdenebayrd/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/erdenebayrd/leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/erdenebayrd/leetcode/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/erdenebayrd/leetcode/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/erdenebayrd/leetcode/tree/master/2059-unique-length-3-palindromic-subsequences) |
@@ -1799,6 +1801,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1851-maximum-number-of-events-that-can-be-attended-ii](https://github.com/erdenebayrd/leetcode/tree/master/1851-maximum-number-of-events-that-can-be-attended-ii) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/erdenebayrd/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1871-jump-game-vii](https://github.com/erdenebayrd/leetcode/tree/master/1871-jump-game-vii) |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [1986-largest-color-value-in-a-directed-graph](https://github.com/erdenebayrd/leetcode/tree/master/1986-largest-color-value-in-a-directed-graph) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/erdenebayrd/leetcode/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2054-two-best-non-overlapping-events](https://github.com/erdenebayrd/leetcode/tree/master/2054-two-best-non-overlapping-events) |
@@ -2631,6 +2634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/erdenebayrd/leetcode/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1067-campus-bikes-ii](https://github.com/erdenebayrd/leetcode/tree/master/1067-campus-bikes-ii) |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/erdenebayrd/leetcode/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2403-minimum-time-to-kill-all-monsters](https://github.com/erdenebayrd/leetcode/tree/master/2403-minimum-time-to-kill-all-monsters) |
 ## Geometry
@@ -2819,6 +2823,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0886-possible-bipartition](https://github.com/erdenebayrd/leetcode/tree/master/0886-possible-bipartition) |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 ## Sqrt Decomposition
 |  |
 | ------- |
@@ -2870,4 +2875,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/erdenebayrd/leetcode/tree/master/1201-ugly-number-iii) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1879-minimum-xor-sum-of-two-arrays](https://github.com/erdenebayrd/leetcode/tree/master/1879-minimum-xor-sum-of-two-arrays) |
 <!---LeetCode Topics End-->
