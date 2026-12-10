@@ -499,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/erdenebayrd/leetcode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/erdenebayrd/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/erdenebayrd/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3885-design-event-manager](https://github.com/erdenebayrd/leetcode/tree/master/3885-design-event-manager) |
 | [3886-sum-of-sortable-integers](https://github.com/erdenebayrd/leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3904-smallest-stable-index-ii](https://github.com/erdenebayrd/leetcode/tree/master/3904-smallest-stable-index-ii) |
 | [3905-multi-source-flood-fill](https://github.com/erdenebayrd/leetcode/tree/master/3905-multi-source-flood-fill) |
@@ -891,6 +892,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3834-minimum-operations-to-convert-all-elements-to-zero](https://github.com/erdenebayrd/leetcode/tree/master/3834-minimum-operations-to-convert-all-elements-to-zero) |
 | [3863-power-grid-maintenance](https://github.com/erdenebayrd/leetcode/tree/master/3863-power-grid-maintenance) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/erdenebayrd/leetcode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3885-design-event-manager](https://github.com/erdenebayrd/leetcode/tree/master/3885-design-event-manager) |
 ## String
 |  |
 | ------- |
@@ -1700,6 +1702,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3678-design-task-manager](https://github.com/erdenebayrd/leetcode/tree/master/3678-design-task-manager) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/erdenebayrd/leetcode/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3863-power-grid-maintenance](https://github.com/erdenebayrd/leetcode/tree/master/3863-power-grid-maintenance) |
+| [3885-design-event-manager](https://github.com/erdenebayrd/leetcode/tree/master/3885-design-event-manager) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/erdenebayrd/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -2309,6 +2312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3797-design-spreadsheet](https://github.com/erdenebayrd/leetcode/tree/master/3797-design-spreadsheet) |
 | [3827-implement-router](https://github.com/erdenebayrd/leetcode/tree/master/3827-implement-router) |
 | [3829-design-ride-sharing-system](https://github.com/erdenebayrd/leetcode/tree/master/3829-design-ride-sharing-system) |
+| [3885-design-event-manager](https://github.com/erdenebayrd/leetcode/tree/master/3885-design-event-manager) |
 ## Data Stream
 |  |
 | ------- |
@@ -2413,6 +2417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3791-fruits-into-baskets-iii](https://github.com/erdenebayrd/leetcode/tree/master/3791-fruits-into-baskets-iii) |
 | [3827-implement-router](https://github.com/erdenebayrd/leetcode/tree/master/3827-implement-router) |
 | [3863-power-grid-maintenance](https://github.com/erdenebayrd/leetcode/tree/master/3863-power-grid-maintenance) |
+| [3885-design-event-manager](https://github.com/erdenebayrd/leetcode/tree/master/3885-design-event-manager) |
 ## Linked List
 |  |
 | ------- |
