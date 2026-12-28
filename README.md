@@ -512,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3905-multi-source-flood-fill](https://github.com/erdenebayrd/leetcode/tree/master/3905-multi-source-flood-fill) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/erdenebayrd/leetcode/tree/master/3919-minimum-cost-to-move-between-indices) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/erdenebayrd/leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/erdenebayrd/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -704,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/erdenebayrd/leetcode/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/erdenebayrd/leetcode/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
 | [3919-minimum-cost-to-move-between-indices](https://github.com/erdenebayrd/leetcode/tree/master/3919-minimum-cost-to-move-between-indices) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/erdenebayrd/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
